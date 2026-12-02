@@ -1,0 +1,84 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 48px;
+  min-height: 48px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  z-index: 10;
+}
+
+.toolbar__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #22242a;
+}
+
+.toolbar__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn--ghost {
+  background: #fff;
+  border-color: #d1d5db;
+  color: #374151;
+}
+
+.btn--ghost:hover {
+  background: #f3f4f6;
+}
+
+.btn--primary {
+  background: #4f52b2; /* bpmn.io's characteristic purple-blue */
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: #3f4291;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.toast {
+  position: absolute;
+  top: 56px;
+  right: 16px;
+  background: #22242a;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  z-index: 20;
+}
+
+/* form-js-editor renders its own palette / canvas / properties-panel
+   three-pane layout inside this container — just give it full space */
+.editor-container {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}

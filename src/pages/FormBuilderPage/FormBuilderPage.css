@@ -1,0 +1,21 @@
+/* FormBuilderPage.css */
+.builder-page {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 48px); /* minus navbar */
+}
+
+.builder-toolbar {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  padding: 8px 16px;
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+.builder-editor {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
